@@ -6,7 +6,7 @@ from google.genai import types
 # CONFIGURAZIONE PAGINA MOBILE
 # ---------------------------------------------------------
 st.set_page_config(
-    page_title="Fame AII - L'Uomo e la Macchina",
+    page_title="Fame AI - L'Uomo e la Macchina",
     page_icon="avatars/page_icon.jpg",
     layout="centered",
     initial_sidebar_state="collapsed"
@@ -69,7 +69,7 @@ col_logo, col_title = st.columns([1, 7], vertical_alignment="center")
 with col_logo:
     st.image("avatars/page_icon.jpg", width=64)
 with col_title:
-    st.subheader("Fame AI: L'Uomooooooo e la Macchina")
+    st.subheader("Fame AI: L'Uomo e la Macchina")
 
 scelta_personaggio = st.selectbox(
     "Scegli il personaggio con cui dialogare:",
