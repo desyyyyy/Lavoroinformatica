@@ -33,7 +33,7 @@ def load_prompt(file_path):
 PERSONAGGI = {
     "Bruno Martelli": {   
         "ruolo": "Musica & Sintetizzatori",
-        "avatar": "avatars/01_saverio.png", #bruno_martelli
+        "avatar": "avatars/bruno_martelli.png", 
         "prompt": load_prompt("prompts/bruno_martelli.txt")
     },
     "Carmen Diaz": {
