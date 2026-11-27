@@ -31,7 +31,7 @@ def load_prompt(file_path):
 # DATABASE PERSONAGGI E SYSTEM PROMPTS
 # ---------------------------------------------------------
 PERSONAGGI = {
-    "Saverio": {   #Bruno Martelli
+    "Bruno Martelli": {   
         "ruolo": "Musica & Sintetizzatori",
         "avatar": "avatars/01_saverio.png", #bruno_martelli
         "prompt": load_prompt("prompts/bruno_martelli.txt")
